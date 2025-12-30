@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272 -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjJkYmE3M2IxMjU1ZjVkYjU2ZDZhODNhYmE5YTA2Zjg5YzAwMDI1ZDciLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI0YzYyMzBhNjQ3NjctU2VsZl9Bc3Nlc3NtZW50X1ZldHRpbmdfR3VpZGVfVGhhaS5odG1sLTczNiJ9LCJleHAiOjE3NjU5NTY1ODcsImlhdCI6MTc2NTk1Mjk4NywiYWxnIjoiUlMyNTYifQ.fdVva2AwOMatlo03OrmEGGLqfkf0yV4hY0AV0BtnaXKjodhU394oxrwGTQSU0rdqPJ9BHfZNiVetMKQp5Y3PEaH478itv3VyjZoxLXKX4wLw1xxKi_tYHkdlbHpqS9CAOVzhmORDqMUPIewhrYjmBoLMuICnacCwFhFXyt6_TaK2Ok-iNbKCb51A7_JSuYJajkVOk9JrSYZP25utatczHy4eKBDMWd1qXKaWEYDWjQRy0dN5baOIah4Xbz_qj7nS8Q7SgppCuTsudH19o6zgaKGKmHnrS3LeZ5mgt91_JsW_teij-TNdlFEae1B7Dxw4lbFwcsOUhJkuAVsionbCiQ","4c6230a64767-Self_Assessment_Vetting_Guide_Thai.html-736")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการประเมินตนเองสำหรับการตรวจสอบเรือ (Vetting Self Assessment Guide)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f8fafc; /* Warm neutral light background */
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 300px; /* Constrained width for the chart */
+            height: 250px;
+            max-height: 250px;
+            margin: 0 auto;
+        }
+        .mock-window {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e2e8f0;
+        }
+        .tab-active {
+            background-color: #ffffff;
+            border-top: 3px solid #3b82f6;
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+        .tab-inactive {
+            background-color: #f1f5f9;
+            color: #64748b;
+        }
+        .step-active {
+            border-left-color: #3b82f6;
+            background-color: #eff6ff;
+        }
+        .step-inactive {
+            border-left-color: #cbd5e1;
+        }
+        /* Hide scrollbar for cleaner look in specific areas */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <!-- Chosen Palette: Corporate Blue & Clean Slate (Professional, Trustworthy, Safe) -->
+    <!-- Application Structure Plan:
+         1. Header: Context setting.
+         2. Interactive Simulation Core: The main section is a split view. Left side is a "Guided Process" (Stepper). Center is a "Mock UI" of the Vetting software. Right side is "Real-time Feedback" (Chart.js) visualizing the completion of the checklist. This allows users to "practice" the manual's instructions instantly.
+         3. Field Encyclopedia: A card-based section explaining the specific data fields (Request Sent, Meeting Date, etc.) separately to avoid cluttering the simulation.
+         4. Navigation Hub (Help): A footer section categorizing the related actions listed in the manual.
+         Rationale: Manuals are boring. A simulator engages the user to click through the tabs and fill the form, reinforcing the muscle memory of the actual task.
+    -->
+    <!-- Visualization & Content Choices:
+         1. Doughnut Chart (Chart.js): Visualizes "Assessment Completion Status". Goal: Inform/Motivate. Interaction: Updates dynamically as user checks "Compliance" boxes in the mock UI. Justification: Provides immediate visual feedback on progress, making the checklist task feel tangible.
+         2. Mock Interface (HTML/Tailwind): Recreates the "Vetting" screen. Goal: Context. Interaction: Clicking tabs, checking boxes. Justification: Familiarizes user with the actual look of the software.
+         3. Dynamic Cards (JS): Field definitions. Goal: Inform. Interaction: Static display with clean layout.
+         4. Stepper (JS): Highlights the active instruction step. Goal: Guide.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.right-0{right:0px}.top-0{top:0px}.z-10{z-index:10}.z-50{z-index:50}.mx-1{margin-left:0.25rem;margin-right:0.25rem}.mx-auto{margin-left:auto;margin-right:auto}.-mr-1{margin-right:-0.25rem}.-mt-1{margin-top:-0.25rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-3{height:0.75rem}.h-8{height:2rem}.h-full{height:100%}.h-4{height:1rem}.max-h-64{max-height:16rem}.max-h-\[500px\]{max-height:500px}.min-h-\[500px\]{min-height:500px}.w-3{width:0.75rem}.w-full{width:100%}.w-px{width:1px}.w-4{width:1rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.flex-grow{flex-grow:1}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-r-lg{border-top-right-radius:0.5rem;border-bottom-right-radius:0.5rem}.rounded-t-md{border-top-left-radius:0.375rem;border-top-right-radius:0.375rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-yellow-200{--tw-border-opacity:1;border-color:rgb(254 240 138 / var(--tw-border-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-green-400{--tw-bg-opacity:1;background-color:rgb(74 222 128 / var(--tw-bg-opacity, 1))}.bg-red-400{--tw-bg-opacity:1;background-color:rgb(248 113 113 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-600{--tw-bg-opacity:1;background-color:rgb(71 85 105 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-700{--tw-gradient-from:#1d4ed8 var(--tw-gradient-from-position);--tw-gradient-to:rgb(29 78 216 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pl-4{padding-left:1rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wide{letter-spacing:0.025em}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.opacity-50{opacity:0.5}.opacity-60{opacity:0.6}.opacity-75{opacity:0.75}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:border-blue-400:hover{--tw-border-opacity:1;border-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:text-blue-800:hover{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(147 197 253 / var(--tw-ring-opacity, 1))}.focus\:ring-blue-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246 / var(--tw-ring-opacity, 1))}.focus\:ring-red-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(239 68 68 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:col-span-6{grid-column:span 6 / span 6}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="text-slate-800">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-600 text-white p-2 rounded-lg font-bold text-lg">SAFIR</div>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-slate-800 leading-tight">คู่มือการประเมินตนเอง (Self Assessment)</span>
+                        <span class="text-xs text-slate-500">สำหรับการตรวจสอบเรือ (Vetting Exercise)</span>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <button onclick="resetSimulation()" class="text-sm text-blue-600 hover:text-blue-800 font-medium px-3 py-1 border border-blue-200 rounded hover:bg-blue-50 transition">
+                        รีเซ็ตแบบจำลอง
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- Introduction Section -->
+        <section class="max-w-4xl mx-auto text-center space-y-4">
+            <h1 class="text-3xl font-bold text-slate-900">การกรอกรายละเอียดการประเมินตนเอง</h1>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                เรียนรู้วิธีการบันทึกข้อมูลการประเมินตนเองของเรือเพื่อเตรียมความพร้อมสำหรับการตรวจสอบจริง (Vetting Exercise) ผ่านระบบจำลองแบบโต้ตอบด้านล่าง
+                ขั้นตอนนี้เป็นขั้นตอนทางเลือก (Optional) แต่มีความสำคัญในการเตรียมความพร้อม
+            </p>
+            <div class="inline-flex items-center gap-2 bg-yellow-50 text-yellow-800 px-4 py-2 rounded-full text-sm font-medium border border-yellow-200">
+                <span>📍 การนำทาง: SAFIR → Vetting Overview</span>
+            </div>
+        </section>
+
+        <!-- Interactive Simulator Section -->
+        <section id="simulator" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left: Step-by-Step Guide -->
+            <div class="lg:col-span-3 space-y-4">
+                <h3 class="font-bold text-slate-700 uppercase tracking-wide text-sm border-b pb-2">ขั้นตอนการทำงาน</h3>
+                <div class="space-y-2">
+                    <div id="step-1" class="step-card cursor-pointer p-4 border-l-4 rounded-r-lg transition-all duration-200 step-active" onclick="setStep(1)">
+                        <span class="block text-xs font-bold text-slate-400 uppercase mb-1">ขั้นตอนที่ 1</span>
+                        <p class="font-medium text-slate-800">เปิดรายงาน Vetting</p>
+                        <p class="text-xs text-slate-500 mt-1">เลือกรายงานเฉพาะเจาะจงที่ต้องการจัดการ</p>
+                    </div>
+                    <div id="step-2" class="step-card cursor-pointer p-4 border-l-4 border-slate-200 rounded-r-lg hover:bg-slate-50 transition-all duration-200" onclick="setStep(2)">
+                        <span class="block text-xs font-bold text-slate-400 uppercase mb-1">ขั้นตอนที่ 2</span>
+                        <p class="font-medium text-slate-800">คลิกแท็บ Self Assessment</p>
+                        <p class="text-xs text-slate-500 mt-1">เข้าสู่หน้าจอการประเมินตนเอง</p>
+                    </div>
+                    <div id="step-3" class="step-card cursor-pointer p-4 border-l-4 border-slate-200 rounded-r-lg hover:bg-slate-50 transition-all duration-200" onclick="setStep(3)">
+                        <span class="block text-xs font-bold text-slate-400 uppercase mb-1">ขั้นตอนที่ 3</span>
+                        <p class="font-medium text-slate-800">กรอกรายละเอียด &amp; ตรวจสอบ</p>
+                        <p class="text-xs text-slate-500 mt-1">ระบุวันที่และติ๊กรายการ Compliance</p>
+                    </div>
+                    <div id="step-4" class="step-card cursor-pointer p-4 border-l-4 border-slate-200 rounded-r-lg hover:bg-slate-50 transition-all duration-200" onclick="setStep(4)">
+                        <span class="block text-xs font-bold text-slate-400 uppercase mb-1">ขั้นตอนที่ 4</span>
+                        <p class="font-medium text-slate-800">บันทึกข้อมูล (Save)</p>
+                        <p class="text-xs text-slate-500 mt-1">เสร็จสิ้นกระบวนการ</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Center: Mock UI -->
+            <div class="lg:col-span-6">
+                <div class="mock-window bg-white rounded-lg overflow-hidden flex flex-col h-full min-h-[500px]">
+                    <!-- Window Header -->
+                    <div class="bg-gradient-to-r from-blue-700 to-blue-600 px-4 py-2 flex justify-between items-center text-white">
+                        <span class="text-sm font-semibold flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-400"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-400"></span>
+                            Vetting - Apollo Century II - จำลอง
+                        </span>
+                        <span class="text-xs opacity-75">BASSnet System</span>
+                    </div>
+
+                    <!-- Toolbar -->
+                    <div class="bg-slate-100 border-b border-slate-200 p-2 flex gap-4 text-slate-600 text-xs overflow-x-auto">
+                        <div class="flex flex-col items-center cursor-pointer hover:text-blue-600" onclick="triggerSave()">
+                            <span class="text-xl">💾</span>
+                            <span>Save</span>
+                        </div>
+                        <div class="flex flex-col items-center cursor-pointer opacity-50">
+                            <span class="text-xl">🖨️</span>
+                            <span>Print</span>
+                        </div>
+                        <div class="w-px bg-slate-300 h-8 mx-1"></div>
+                        <div class="flex flex-col items-center cursor-pointer opacity-50">
+                            <span class="text-xl">🔍</span>
+                            <span>Find</span>
+                        </div>
+                    </div>
+
+                    <!-- Tabs -->
+                    <div class="flex bg-slate-200 pt-2 px-2 gap-1 overflow-x-auto">
+                        <button onclick="alert(&#39;โปรดคลิกแท็บ Self Assessment เพื่อดำเนินการต่อ&#39;)" class="px-4 py-2 text-sm rounded-t-md tab-inactive">General</button>
+                        <button onclick="alert(&#39;โปรดคลิกแท็บ Self Assessment เพื่อดำเนินการต่อ&#39;)" class="px-4 py-2 text-sm rounded-t-md tab-inactive">Planning</button>
+                        <button id="tab-self-assessment" onclick="activateTab()" class="px-4 py-2 text-sm rounded-t-md transition-colors tab-inactive">Self Assessment</button>
+                        <button class="px-4 py-2 text-sm rounded-t-md tab-inactive opacity-60">Vetting</button>
+                        <button id="tab-observations" class="px-4 py-2 text-sm rounded-t-md tab-inactive opacity-60 relative">
+                            Observations
+                            <span id="obs-badge" class="hidden absolute top-0 right-0 -mt-1 -mr-1 w-3 h-3 bg-red-500 rounded-full"></span>
+                        </button>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div id="mock-content-placeholder" class="p-8 flex items-center justify-center bg-slate-50 flex-grow text-slate-400">
+                        <div class="text-center">
+                            <p class="text-4xl mb-2">👆</p>
+                            <p>คลิกที่แท็บ <strong>Self Assessment</strong> เพื่อเริ่มจำลองการทำงาน</p>
+                        </div>
+                    </div>
+
+                    <!-- Active Form Content (Hidden initially) -->
+                    <div id="mock-content-form" class="hidden p-4 bg-white flex-grow flex flex-col gap-4 text-sm overflow-y-auto max-h-[500px]">
+                        <!-- Date Fields -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-3 rounded border border-slate-200">
+                            <div class="space-y-1">
+                                <label class="text-xs font-bold text-slate-500">Self Assessment Started</label>
+                                <input type="date" class="w-full border rounded px-2 py-1 text-slate-700 bg-white focus:ring-2 focus:ring-blue-300 outline-none" onchange="updateProgress(&#39;fields&#39;)">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-xs font-bold text-slate-500">Checklist Completed</label>
+                                <input type="date" class="w-full border rounded px-2 py-1 text-slate-700 bg-white focus:ring-2 focus:ring-blue-300 outline-none" onchange="updateProgress(&#39;fields&#39;)">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-xs font-bold text-slate-500">Checklist Name</label>
+                                <select class="w-full border rounded px-2 py-1 text-slate-700 bg-white" onchange="updateProgress(&#39;fields&#39;)">
+                                    <option>EXTERNAL AUDIT</option>
+                                    <option>INTERNAL AUDIT</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Checklist Table -->
+                        <div class="border rounded flex-grow flex flex-col">
+                            <div class="bg-slate-100 p-2 border-b font-bold text-xs flex justify-between items-center">
+                                <span>Checklist Items</span>
+                                <span class="text-blue-600 cursor-pointer hover:underline" onclick="toggleTransfer()">Transfer Obs</span>
+                            </div>
+                            <div class="overflow-auto max-h-64 relative">
+                                <table class="w-full text-left border-collapse">
+                                    <thead class="bg-slate-50 text-xs text-slate-500 sticky top-0 shadow-sm z-10">
+                                        <tr>
+                                            <th class="p-2 border-b">Item No</th>
+                                            <th class="p-2 border-b">Description</th>
+                                            <th class="p-2 border-b text-center">Compliance</th>
+                                            <th class="p-2 border-b text-center">Obs</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="checklist-body" class="text-xs"><tr class="bg-white">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.01</td>
+                    <td class="p-2 border-b">1.0 Introduction and Application</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(0)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(0)">
+                    </td>
+                </tr><tr class="bg-slate-50">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.10</td>
+                    <td class="p-2 border-b">10.0 Maintenance Routines</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(1)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(1)">
+                    </td>
+                </tr><tr class="bg-white">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.02</td>
+                    <td class="p-2 border-b">2.0 Safety and Definitions</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(2)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(2)">
+                    </td>
+                </tr><tr class="bg-slate-50">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.03</td>
+                    <td class="p-2 border-b">3.0 General</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(3)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(3)">
+                    </td>
+                </tr><tr class="bg-white">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.04</td>
+                    <td class="p-2 border-b">4.0 Loading</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(4)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(4)">
+                    </td>
+                </tr><tr class="bg-slate-50">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.05</td>
+                    <td class="p-2 border-b">5.0 Discharging</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(5)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(5)">
+                    </td>
+                </tr><tr class="bg-white">
+                    <td class="p-2 border-b text-slate-500 font-mono">BCHM.06</td>
+                    <td class="p-2 border-b">6.0 Cargo Care</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" onchange="toggleCompliance(6)">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" onchange="toggleObs(6)">
+                    </td>
+                </tr></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Real-time Stats & Explainer -->
+            <div class="lg:col-span-3 space-y-6">
+                <!-- Progress Chart -->
+                <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-slate-700 text-sm mb-4 text-center">สถานะความครบถ้วน</h4>
+                    <div class="chart-container">
+                        <canvas id="completionChart" width="196" height="200" style="display: block; box-sizing: border-box; height: 250px; width: 245.5px;"></canvas>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <span id="progress-text" class="text-2xl font-bold text-blue-600">0%</span>
+                        <p class="text-xs text-slate-500">ของข้อมูลและการตรวจสอบ</p>
+                    </div>
+                </div>
+
+                <!-- Contextual Help Box -->
+                <div id="context-help" class="bg-blue-50 p-4 rounded-lg border border-blue-100 text-sm text-blue-800">
+                    <p class="font-bold mb-1">💡 คำแนะนำ</p>
+                    <p id="context-msg">เริ่มต้นด้วยการคลิกที่แท็บ <strong>Self Assessment</strong> ในหน้าจอจำลอง</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glossary / Data Dictionary Section -->
+        <section class="space-y-6">
+            <div class="border-l-4 border-blue-600 pl-4">
+                <h2 class="text-2xl font-bold text-slate-800">คำอธิบายข้อมูล (Data Glossary)</h2>
+                <p class="text-slate-500">รายละเอียดของฟิลด์ข้อมูลที่คุณต้องกรอกในหน้า Self Assessment</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border hover:border-blue-400 transition-colors group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded group-hover:bg-blue-600 group-hover:text-white transition">📅</span>
+                        <h3 class="font-bold text-slate-800">Request Sent to Vessel</h3>
+                    </div>
+                    <p class="text-sm text-slate-600">วันที่แจ้งให้เรือทราบเกี่ยวกับการตรวจสอบ แสดงอัตโนมัติจากแท็บ Planning</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border hover:border-blue-400 transition-colors group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded group-hover:bg-blue-600 group-hover:text-white transition">🤝</span>
+                        <h3 class="font-bold text-slate-800">Meeting with Vessel</h3>
+                    </div>
+                    <p class="text-sm text-slate-600">วันที่ประชุมกับเรือ ดึงข้อมูลมาจากแท็บ Planning</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border hover:border-blue-400 transition-colors group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded group-hover:bg-blue-600 group-hover:text-white transition">⏱️</span>
+                        <h3 class="font-bold text-slate-800">Self Assessment Started</h3>
+                    </div>
+                    <p class="text-sm text-slate-600">ช่วงเวลาเริ่มการประเมินตนเอง ดึงข้อมูลมาจากแท็บ Planning</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border hover:border-blue-400 transition-colors group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded group-hover:bg-blue-600 group-hover:text-white transition">✅</span>
+                        <h3 class="font-bold text-slate-800">Checklist Completed</h3>
+                    </div>
+                    <p class="text-sm text-slate-600"><strong>ต้องระบุ:</strong> วันที่เรือทำรายการตรวจสอบเสร็จสิ้นสมบูรณ์</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border hover:border-blue-400 transition-colors group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded group-hover:bg-blue-600 group-hover:text-white transition">🏁</span>
+                        <h3 class="font-bold text-slate-800">Self Assessment Completed</h3>
+                    </div>
+                    <p class="text-sm text-slate-600">วันที่การดำเนินการเสร็จสมบูรณ์ ดึงข้อมูลมาจากแท็บ Planning</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border hover:border-blue-400 transition-colors group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded group-hover:bg-blue-600 group-hover:text-white transition">📋</span>
+                        <h3 class="font-bold text-slate-800">Checklist Items</h3>
+                    </div>
+                    <p class="text-sm text-slate-600">รายการที่ต้องตรวจสอบ ให้ติ๊กช่อง <strong>Compliance</strong> เพื่อยืนยัน หรือช่อง <strong>Obs</strong> หากมีข้อสังเกต</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Help & Related Actions Section -->
+        <section class="bg-slate-800 rounded-2xl p-8 text-white">
+            <h2 class="text-2xl font-bold mb-6">ความช่วยเหลือ (Help) &amp; งานที่เกี่ยวข้อง</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <a href="blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272#" class="flex items-center gap-3 p-3 rounded hover:bg-slate-700 transition">
+                    <span class="bg-slate-600 p-1 rounded text-xs">🔍</span>
+                    <span class="text-sm">ค้นหารายงานการตรวจสอบเรือ</span>
+                </a>
+                <a href="blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272#" class="flex items-center gap-3 p-3 rounded hover:bg-slate-700 transition">
+                    <span class="bg-slate-600 p-1 rounded text-xs">➕</span>
+                    <span class="text-sm">สร้างรายงานการตรวจสอบใหม่</span>
+                </a>
+                <a href="blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272#" class="flex items-center gap-3 p-3 rounded hover:bg-slate-700 transition">
+                    <span class="bg-slate-600 p-1 rounded text-xs">📅</span>
+                    <span class="text-sm">วางแผนการดำเนินการ (Planning)</span>
+                </a>
+                <a href="blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272#" class="flex items-center gap-3 p-3 rounded hover:bg-slate-700 transition">
+                    <span class="bg-slate-600 p-1 rounded text-xs">📝</span>
+                    <span class="text-sm">ลงทะเบียนข้อสังเกต (Observations)</span>
+                </a>
+                <a href="blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272#" class="flex items-center gap-3 p-3 rounded hover:bg-slate-700 transition">
+                    <span class="bg-slate-600 p-1 rounded text-xs">📊</span>
+                    <span class="text-sm">ส่งรายงานเพื่อวิเคราะห์ (Analysis)</span>
+                </a>
+                <a href="blob:https://68tucw60171q8gegl3myky5j3pgqpe0pjkb757ui3lm8h25km5-h842232647.scf.usercontent.goog/a7306a07-e83b-4079-8fc7-5e4c25ba0272#" class="flex items-center gap-3 p-3 rounded hover:bg-slate-700 transition">
+                    <span class="bg-slate-600 p-1 rounded text-xs">🚫</span>
+                    <span class="text-sm">ปิดรายงาน (Close Report)</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center text-slate-500 text-sm">
+            <p>© 2025 BASSnet Interactive Guide. สร้างขึ้นจากคู่มือ "Entering Self Assessment Details for a Vetting Exercise"</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // State Management
+        let currentStep = 1;
+        let isTabActive = false;
+        let checklistData = [
+            { id: "BCHM.01", desc: "1.0 Introduction and Application", compliant: false, obs: false },
+            { id: "BCHM.10", desc: "10.0 Maintenance Routines", compliant: false, obs: false },
+            { id: "BCHM.02", desc: "2.0 Safety and Definitions", compliant: false, obs: false },
+            { id: "BCHM.03", desc: "3.0 General", compliant: false, obs: false },
+            { id: "BCHM.04", desc: "4.0 Loading", compliant: false, obs: false },
+            { id: "BCHM.05", desc: "5.0 Discharging", compliant: false, obs: false },
+            { id: "BCHM.06", desc: "6.0 Cargo Care", compliant: false, obs: false },
+        ];
+        
+        // Chart Instance
+        let completionChart;
+
+        // Initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            renderChecklist();
+            initChart();
+            updateStepUI(1);
+        });
+
+        // Chart Logic
+        function initChart() {
+            const ctx = document.getElementById('completionChart').getContext('2d');
+            completionChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Completed', 'Remaining'],
+                    datasets: [{
+                        data: [0, 100],
+                        backgroundColor: ['#3b82f6', '#e2e8f0'],
+                        borderWidth: 0,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '75%',
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: { enabled: false }
+                    }
+                }
+            });
+        }
+
+        function updateChart() {
+            // Calculate progress: 30% for date fields, 70% for checklist
+            let dateFieldsFilled = 0;
+            const inputs = document.querySelectorAll('#mock-content-form input[type="date"], #mock-content-form select');
+            inputs.forEach(input => {
+                if(input.value) dateFieldsFilled++;
+            });
+            const fieldScore = (dateFieldsFilled / inputs.length) * 30;
+
+            const checklistCompliantCount = checklistData.filter(i => i.compliant).length;
+            const checklistScore = (checklistCompliantCount / checklistData.length) * 70;
+
+            const totalScore = Math.round(fieldScore + checklistScore);
+
+            // Update Chart
+            completionChart.data.datasets[0].data = [totalScore, 100 - totalScore];
+            completionChart.update();
+
+            // Update Text
+            document.getElementById('progress-text').innerText = `${totalScore}%`;
+            
+            // Step progression logic
+            if (isTabActive && totalScore > 10 && currentStep === 2) {
+                setStep(3);
+            }
+            if (totalScore === 100 && currentStep === 3) {
+                setStep(4);
+                document.getElementById('context-msg').innerHTML = "ยอดเยี่ยม! ข้อมูลครบถ้วนแล้ว กดปุ่ม <strong>Save</strong> ด้านบนเพื่อบันทึก";
+            }
+        }
+
+        // Checklist Logic
+        function renderChecklist() {
+            const tbody = document.getElementById('checklist-body');
+            tbody.innerHTML = '';
+            checklistData.forEach((item, index) => {
+                const tr = document.createElement('tr');
+                tr.className = index % 2 === 0 ? 'bg-white' : 'bg-slate-50';
+                tr.innerHTML = `
+                    <td class="p-2 border-b text-slate-500 font-mono">${item.id}</td>
+                    <td class="p-2 border-b">${item.desc}</td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500" 
+                               ${item.compliant ? 'checked' : ''} 
+                               onchange="toggleCompliance(${index})">
+                    </td>
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" class="w-4 h-4 text-red-500 rounded focus:ring-red-500" 
+                               ${item.obs ? 'checked' : ''} 
+                               onchange="toggleObs(${index})">
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function toggleCompliance(index) {
+            checklistData[index].compliant = !checklistData[index].compliant;
+            updateChart();
+        }
+
+        function toggleObs(index) {
+            checklistData[index].obs = !checklistData[index].obs;
+            
+            // Show/Hide Badge on Observations Tab
+            const hasObs = checklistData.some(i => i.obs);
+            const badge = document.getElementById('obs-badge');
+            if (hasObs) {
+                badge.classList.remove('hidden');
+                if(currentStep === 3) {
+                    document.getElementById('context-msg').innerHTML = "คุณได้เลือก <strong>Obs</strong> (Observation) อย่าลืมกด 'Transfer Obs' เพื่อย้ายรายการ";
+                }
+            } else {
+                badge.classList.add('hidden');
+            }
+        }
+
+        // Mock UI Logic
+        function activateTab() {
+            isTabActive = true;
+            
+            // UI Update
+            document.getElementById('mock-content-placeholder').classList.add('hidden');
+            document.getElementById('mock-content-form').classList.remove('hidden');
+            
+            const btn = document.getElementById('tab-self-assessment');
+            btn.classList.remove('tab-inactive');
+            btn.classList.add('tab-active');
+            
+            setStep(3);
+            document.getElementById('context-msg').innerText = "กรอกวันที่ 'Checklist Completed' และติ๊กเลือก Compliance ในตาราง";
+        }
+
+        function triggerSave() {
+            if (!isTabActive) return;
+            
+            // Visual Feedback
+            const btn = event.currentTarget;
+            const originalText = btn.innerHTML;
+            btn.innerHTML = `<span class="text-xl text-green-500">✓</span><span class="text-green-600">Saved</span>`;
+            
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                if(currentStep === 4 || currentStep === 3) {
+                    alert("บันทึกข้อมูลเรียบร้อย! (Simulation Complete)");
+                }
+            }, 1000);
+            
+            setStep(4);
+            document.getElementById('context-msg').innerText = "การจำลองเสร็จสมบูรณ์ คุณสามารถรีเซ็ตเพื่อเริ่มใหม่ได้";
+        }
+
+        function toggleTransfer() {
+            const hasObs = checklistData.some(i => i.obs);
+            if(hasObs) {
+                alert("โอนย้ายรายการ Observation ไปยังแท็บ Observations เรียบร้อยแล้ว (Simulated)");
+                // Clear Obs for demo
+                checklistData.forEach(i => i.obs = false);
+                renderChecklist();
+                document.getElementById('obs-badge').classList.add('hidden');
+            } else {
+                alert("ไม่มีรายการที่เลือก Obs (Observation) เพื่อทำการโอนย้าย");
+            }
+        }
+
+        // Stepper Logic
+        function setStep(step) {
+            currentStep = step;
+            updateStepUI(step);
+            
+            // Context Message Updates
+            const msgEl = document.getElementById('context-msg');
+            switch(step) {
+                case 1: msgEl.innerText = "ขั้นตอนแรก: เปิดรายงาน Vetting ที่คุณต้องการทำงานด้วย"; break;
+                case 2: msgEl.innerText = "คลิกที่แท็บ 'Self Assessment' ในหน้าจอจำลองตรงกลาง"; break;
+                case 3: msgEl.innerText = "กรอกข้อมูลวันที่และตรวจสอบรายการ Checklist ให้ครบถ้วน"; break;
+                case 4: msgEl.innerText = "เมื่อครบถ้วนแล้ว ให้กดปุ่ม Save ที่แถบเครื่องมือด้านบน"; break;
+            }
+        }
+
+        function updateStepUI(activeStep) {
+            for (let i = 1; i <= 4; i++) {
+                const el = document.getElementById(`step-${i}`);
+                if (i === activeStep) {
+                    el.classList.add('step-active');
+                    el.classList.remove('border-slate-200');
+                    el.classList.add('border-l-4');
+                } else {
+                    el.classList.remove('step-active');
+                    el.classList.add('border-slate-200');
+                }
+            }
+        }
+
+        function resetSimulation() {
+            isTabActive = false;
+            currentStep = 1;
+            checklistData.forEach(i => { i.compliant = false; i.obs = false; });
+            
+            // Reset Inputs
+            const inputs = document.querySelectorAll('#mock-content-form input[type="date"]');
+            inputs.forEach(i => i.value = '');
+            
+            // Reset UI
+            document.getElementById('mock-content-placeholder').classList.remove('hidden');
+            document.getElementById('mock-content-form').classList.add('hidden');
+            document.getElementById('tab-self-assessment').classList.add('tab-inactive');
+            document.getElementById('tab-self-assessment').classList.remove('tab-active');
+            document.getElementById('obs-badge').classList.add('hidden');
+            
+            renderChecklist();
+            updateChart();
+            setStep(1);
+        }
+
+        function updateProgress(source) {
+            updateChart();
+        }
+
+    </script>
+
+</body></html>
